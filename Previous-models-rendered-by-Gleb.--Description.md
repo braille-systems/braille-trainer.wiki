@@ -18,3 +18,4 @@
 17. Кнопки с удерживанием х3
 18. Резисторы 10К х4, 100 х2
 19. Мелочи 
+![item No. 17](https://drive.google.com/file/d/1WahCBlmeEipxUds4NVYI7zJfKK2hBvOd/view)
