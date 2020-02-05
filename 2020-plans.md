@@ -35,13 +35,9 @@
 
 Этот режим должен быть похож на режим *Practice* в [приложении BrailleTutor](https://play.google.com/store/apps/details?id=com.lukeneedham.brailletutor)
 
-## Настройки
-
-    TODO - хотя и так понятно, кажется.
-
 ## Выход
 
-Как в `GetThere`: тап в верхней половине экрана - да, в нижней - нет (визуально верхняя покрашена в зелёный, нижняя в красный)
+Как в [навигаторе для незрячих GetThere](https://play.google.com/store/apps/details?id=com.LewLasher.getthere&hl=ru): тап в верхней половине экрана - да, в нижней - нет (визуально верхняя покрашена в зелёный, нижняя в красный)
 
 # Что потом
 Идеи - как от нас, так и предложенные незрячими (aka Product Backlog)
