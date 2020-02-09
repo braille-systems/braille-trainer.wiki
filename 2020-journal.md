@@ -16,5 +16,8 @@
 **См. презентацию, где показан интерфейс основного приложения и Braille Anki**: <br>
 https://drive.google.com/open?id=1gVY55evrFlcfjKJ8o2qrcr82NCvj1sjR
 
+Примерная дорожная карта:
+![braille_android](https://user-images.githubusercontent.com/23435506/74108482-e1db3b80-4b8b-11ea-9036-09c2daa8ecbb.jpg)
+
 Дополнительно:
-- Валере: показать всем по необходимости, как работать с Git
+- Валере: Рассказать о GitFlow. Показать всем по необходимости, как работать с Git
