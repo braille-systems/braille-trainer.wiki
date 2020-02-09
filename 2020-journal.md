@@ -17,7 +17,6 @@
 https://drive.google.com/open?id=1gVY55evrFlcfjKJ8o2qrcr82NCvj1sjR
 
 Примерная дорожная карта:
-![braille_android](https://user-images.githubusercontent.com/23435506/74108482-e1db3b80-4b8b-11ea-9036-09c2daa8ecbb.jpg)
-
+![braille_android](https://user-images.githubusercontent.com/23435506/74108531-662dbe80-4b8c-11ea-85bc-a4e4fc1a5781.jpg)
 Дополнительно:
 - Валере: Рассказать о GitFlow. Показать всем по необходимости, как работать с Git
